@@ -20,7 +20,6 @@ http://44.210.215.216:11434/v1,llama3.1:latest
 http://119.205.198.118:11434/v1,gemma2:2b
 http://100.42.179.18:11434/v1,"smollm2:135m, mxbai-embed-large:latest, orca-mini:latest, gemma2:2b, qwen2:1.5b"
 http://195.189.60.190:80/v1,
-http://117.50.174.178:11434/v1,"smollm2:135m, deepseek-r1:14b"
 http://74.208.194.7:11434/v1,"qwen2.5:1.5b, smollm2:135m, llama2:latest, llama3.2:3b, llama3.2:1b, llama3.1:latest"
 http://37.27.142.242:11434/v1,"smollm2:135m, llama2:latest, qwen2.5:0.5b, llama3.3:latest"
 http://183.56.232.10:11434/v1,"glm4:latest, sinvie-huian-7b:latest, nomic-embed-text:latest, qwen2:7b"
@@ -113,7 +112,6 @@ http://180.214.179.92:5050/v1,"llava:latest, nomic-embed-text:latest, starcoder2
 http://101.227.51.215:8000/v1,"qwen3:14b, qwen3:8b"
 http://223.26.59.163:11434/v1,"smollm2:135m, deepseek-r1:7b"
 http://133.18.43.248:11434/v1,"smollm2:135m, mattw/pygmalion:latest, llama3-backup:latest, mario:latest, mistral:latest, gemma3:4b, llama3.2:latest, gemma3:1b, llama3:latest"
-http://120.76.246.34:11434/v1,"smollm2:135m, llama3.2:3b-instruct-q5_K_M, deepseek-r1:1.5b, qwen2.5-coder:1.5b, qwen2.5-coder:0.5b, llama3.2:1b, qwen2.5:0.5b, qwen2.5:1.5b, tinyllama:latest"
 http://47.108.65.220:11434/v1,"smollm2:135m, llama3.2:3b-instruct-q5_K_M, deepseek-r1:7b, deepseek-r1:14b"
 http://ollama.gongchengguanjia.com/v1,"smollm2:135m, Academic_Research_Probe:latest, gemma3:1b, gemma3:4b"
 http://59.110.157.94:11434/v1,"smollm2:135m, Academic_Research_Probe:latest, gemma3:1b, gemma3:4b"
@@ -148,7 +146,6 @@ http://164.68.115.51:11434/v1,"llama3.2:1b, gemma:2b, qwen2.5:3b, llama3.2:3b"
 http://173.212.225.112:11434/v1,"smollm2:135m, mattw/pygmalion:latest, llama3-backup:latest, mario:latest, llama3.2:latest, llama3.2:3b-instruct-q5_K_M, llava:latest, deepseek-coder-v2:latest, deepseek-r1:1.5b, deepseek-r1:14b, deepseek-r1:7b"
 http://144.76.1.154:11434/v1,"smollm2:135m, llama3.2:1b-instruct-q4_K_M, deepseek-r1:1.5b, llama3.2:3b-instruct-q5_K_M, llama3.1:8b-instruct-q4_K_M, deepseek-r1:8b-llama-distill-fp16, deepseek-r1:8b"
 http://212.57.116.194:11434/v1,"smollm2:135m, llama3.2:latest, mattw/pygmalion:latest, llama3-backup:latest, mario:latest, llama3.2:3b-instruct-q5_K_M, llama3.1:8b, nomic-embed-text:latest"
-http://194.163.183.196:11434/v1,"smollm2:135m, qwen3:1.7b, qwen3:0.6b"
 http://172.174.247.46:11434/v1,"smollm2:135m, all-minilm:latest, llama3-backup:latest, llama3.1:8b, llama3.1:8b-instruct-q4_K_M, llama3.2:latest, qwen2.5:1.5b"
 http://195.201.107.102:11434/v1,"smollm2:135m, gemma3:latest, deepseek-r1:8b, llama3.1:8b, llama3.1:8b-instruct-q4_K_M, qwen2.5-coder:latest"
 http://45.136.18.36:11434/v1,"smollm2:135m, mattw/pygmalion:latest, mario:latest, llama3-backup:latest, llama3.1:8b, llama3.2:latest"
