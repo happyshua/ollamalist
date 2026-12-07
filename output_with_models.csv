@@ -276,3 +276,4 @@ http://3.64.124.222:11434/v1,"llama3.2:3b, aya:8b, qwen2.5:7b, phi:latest, llama
 https://ai.yubasync.com/v1,"llama3.2:3b, phi4:latest, mistral:latest, deepseek-r1:latest, phi:latest, qwen2.5-coder:latest"
 http://178.104.43.131:11434/v1,qwen2.5:3b
 http://104.237.139.130:25084/v1,"deepseek-r1:latest, llama3:8b-text-q4_K_S, qwen:latest, llama3:latest, mistral:latest"
+http://185.209.113.184:11434/v1,"smollm2:135m, richardyoung/gemma-4-12b-coder-abliterated:Q4_K_M, hf.co/INSAIT-Institute/BgGPT-Gemma-3-4B-IT-GGUF:Q4_K_M, deepseek-coder:latest, deepseek-coder-v2:latest, qwen2.5:latest"
