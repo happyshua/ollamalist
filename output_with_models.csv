@@ -7,7 +7,6 @@ http://43.134.234.41:11434/v1,"smollm2:135m, llama3:8b"
 http://20.38.33.40:11434/v1,"deepseek-r1:8b, phi4:latest, wizardlm2:latest, jimscard/whiterabbit-neo:latest, codestral:latest, llama3.2:latest, deepseek-coder-v2:latest, nomic-embed-text:latest, qwen2.5-coder:32b"
 http://139.162.113.117:11434/v1,
 http://36.138.100.70:11434/v1,"deepseek-r1:70b, deepseek-r1:671b, Qwen2-7B-Instruct:latest"
-http://52.176.50.177:11434/v1,
 http://86.50.169.115:11434/v1,"smollm2:135m, hf.co/tensorblock/Viking-13B-GGUF:Q6_K, deepseek-r1:8b, dolphin-llama3:8b, qwen2.5-coder:1.5b, qwen2.5-coder:latest, codellama:latest, llama3.2-vision:latest, Godmoded/llama3-lexi-uncensored:latest, Poro34B_Q8:latest, hf.co/mradermacher/Viking-33B-i1-GGUF:IQ1_M, hf.co/QuantFactory/NeuralDaredevil-8B-abliterated-GGUF:Q8_0, mistral:latest, llama2:latest, llama2-uncensored:latest, llama3.2:latest"
 http://18.208.48.168:11434/v1,
 http://44.210.215.216:11434/v1,llama3.1:latest
@@ -107,7 +106,6 @@ http://14.49.189.152:11434/v1,"smollm2:135m, mistral-small:24b-instruct-2501-q8_
 http://47.111.0.211:11434/v1,"smollm2:135m, qwen2.5:latest, bge-m3:latest, qllama/bge-large-zh-v1.5:latest, all-minilm:latest, quentinz/bge-large-zh-v1.5:latest, mxbai-embed-large:latest, gemma2:2b, deepseek-r1:1.5b"
 http://39.101.68.23:11434/v1,"smollm2:135m, mario:latest, deepseek-r1:1.5b"
 http://82.157.64.51:11434/v1,"smollm2:135m, llama3.2:3b-instruct-q5_K_M, deepseek-r1:1.5b, bge-m3:latest"
-http://159.54.153.166:11434/v1,"smollm2:135m, deepseek-r1:1.5b, gemma3:1b, gemma3:12b, deepseek-r1:8b, gemma3:4b"
 http://78.46.88.135:8080/v1,"qwen2.5:0.5b-instruct-fp16, qwen2.5:latest, qwen2.5:32b, gemma3:27b-it-q4_K_M, nomic-embed-text:latest"
 http://138.199.212.240:11434/v1,"gemma3:latest, smollm2:135m, llama3.1:8b-instruct-q4_K_M, deepseek-r1:8b, llama3.1:8b, gemma3:4b"
 http://91.98.74.49:11434/v1,"gpt-oss:20b, smollm2:135m, gemma3:latest, llama3.1:8b-instruct-q4_K_M, llama3:latest"
